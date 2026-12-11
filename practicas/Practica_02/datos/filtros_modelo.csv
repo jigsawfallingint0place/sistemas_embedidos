@@ -1,0 +1,6 @@
+filtro,sigma_mV,reduccion_pct,t90_ms_desde_primera_muestra
+Crudo,32.758,0.0,0
+MA8,11.319,65.45,70
+MA16,7.852,76.03,140
+EMA 0.2,10.618,67.59,100
+EMA 0.05,4.754,85.49,440

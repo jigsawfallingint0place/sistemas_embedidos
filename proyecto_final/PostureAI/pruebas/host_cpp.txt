@@ -1,0 +1,6 @@
+N=600
+Correctas=584
+Coincidencia Python-C++=600
+Latencia media host (us/inferencia)=0.016206
+Bytes parametros=21
+Checksum=1206000

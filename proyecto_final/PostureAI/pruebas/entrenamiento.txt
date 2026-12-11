@@ -1,0 +1,71 @@
+{
+  "origen": "Sint\u00e9tico: no medici\u00f3n f\u00edsica",
+  "n": 3000,
+  "particiones": {
+    "train": 1800,
+    "val": 600,
+    "test": 600
+  },
+  "sesiones": {
+    "train": 12,
+    "val": 4,
+    "test": 4
+  },
+  "C": 100,
+  "validacion_float": 0.9783333333333334,
+  "exactitud_float": 0.975,
+  "exactitud_int8": 0.9733333333333334,
+  "acuerdo_float_int8": 0.9933333333333333,
+  "confusion": [
+    [
+      191,
+      8,
+      1
+    ],
+    [
+      4,
+      195,
+      1
+    ],
+    [
+      2,
+      0,
+      198
+    ]
+  ],
+  "clasificacion": {
+    "vertical": {
+      "precision": 0.9695431472081218,
+      "recall": 0.955,
+      "f1-score": 0.9622166246851386,
+      "support": 200.0
+    },
+    "frontal": {
+      "precision": 0.9605911330049262,
+      "recall": 0.975,
+      "f1-score": 0.967741935483871,
+      "support": 200.0
+    },
+    "lateral": {
+      "precision": 0.99,
+      "recall": 0.99,
+      "f1-score": 0.99,
+      "support": 200.0
+    },
+    "accuracy": 0.9733333333333334,
+    "macro avg": {
+      "precision": 0.9733780934043494,
+      "recall": 0.9733333333333333,
+      "f1-score": 0.9733195200563364,
+      "support": 600.0
+    },
+    "weighted avg": {
+      "precision": 0.9733780934043492,
+      "recall": 0.9733333333333334,
+      "f1-score": 0.9733195200563366,
+      "support": 600.0
+    }
+  },
+  "parametros_float_bytes": 48,
+  "parametros_int8_bytes": 21
+}

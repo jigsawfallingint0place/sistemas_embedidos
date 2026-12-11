@@ -1,0 +1,4 @@
+Prueba local de software (no Raspberry Pi)
+Equipo de ejecución: Linux-6.18.64-x86_64-with-glibc2.41 x86_64
+Python puro: 31.335 ns/MAC; N=1024; rep=1000; resultado=-46.0
+NumPy float32: 0.740 ns/MAC; N=1024; rep=1000; resultado=-46.0

@@ -1,0 +1,4 @@
+modo,paso_us,iteraciones_s_media,periodo_ms_medio,error_max_ms
+Libre,8,125000.17,500.0,0.0
+delay(1),1008,992.33,499.968,0.032
+UART por vuelta,1050,952.67,499.99091,0.85

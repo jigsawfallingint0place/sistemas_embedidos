@@ -1,0 +1,19 @@
+=== base (anfitrión) ===
+.rodata                 4    8192
+.data                  16   16384
+.bss                    8   16400
+=== const (anfitrión) ===
+.rodata              16416    8192
+.data                   16   32768
+.bss                     8   32784
+0000000000002020 0000000000004000 R pesos
+=== data (anfitrión) ===
+.rodata                  4    8192
+.data                16416   16384
+.bss                     8   32800
+0000000000004020 0000000000004000 D pesos
+=== bss (anfitrión) ===
+.rodata                  4    8192
+.data                   16   16384
+.bss                 16416   16416
+0000000000004040 0000000000004000 B pesos

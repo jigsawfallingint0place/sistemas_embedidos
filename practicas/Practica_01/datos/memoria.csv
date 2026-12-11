@@ -1,0 +1,5 @@
+modo,flash_programa_B,ram_estatica_B,rodata_B,data_B,bss_B,direccion_pesos
+base,,,,,,
+const,,,,,,
+inicializado,,,,,,
+sin_inicializar,,,,,,

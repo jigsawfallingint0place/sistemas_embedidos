@@ -1,0 +1,13 @@
+MHz,N,formato,ns_MAC,ciclos_MAC_estimados
+240,1024,float32,,
+240,1024,int8,,
+160,1024,float32,,
+160,1024,int8,,
+80,1024,float32,,
+80,1024,int8,,
+240,256,float32,,
+240,256,int8,,
+240,4096,float32,,
+240,4096,int8,,
+240,512,float32,,
+240,512,int8,,

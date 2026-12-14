@@ -9,55 +9,30 @@
 
 ## Descripción
 
-Esta carpeta contiene el desarrollo de las prácticas de laboratorio
-correspondientes a la asignatura de Aplicaciones de Inteligencia
-Artificial en Sistemas Embebidos.
-
-Las actividades integran fundamentos teóricos, programación de
-microcontroladores, simulación de circuitos, análisis de resultados
-y documentación técnica.
+Esta carpeta contiene las prácticas de laboratorio
+correspondientes a la asignatura, organizadas conforme
+a los enunciados oficiales y sus criterios de evaluación.
 
 ## Índice de prácticas
 
-| Práctica | Tema | Archivos |
+| Práctica | Tema | Documentación |
 | --- | --- | --- |
-| 01 | Plataforma de desarrollo: microcontrolador/SBC, toolchain y primer firmware | [Consultar práctica](./Practica_01/) |
-| 02 | Entradas y salidas (GPIO) mediante sensores y actuadores | [Consultar práctica](./Practica_02/) |
-
-## Práctica 1. Plataforma de desarrollo y primer firmware
-
-- Arquitectura del microcontrolador ESP32.
-- Configuración de herramientas de desarrollo.
-- Compilación cruzada.
-- Análisis de memoria Flash y RAM.
-- Implementación de un superlazo no bloqueante.
-- Benchmark de operaciones MAC en float32 e int8.
-- Configuración y análisis de plataformas SBC.
-
-## Práctica 2. Entradas y salidas mediante sensores y actuadores
-
-- Configuración de puertos GPIO.
-- Antirrebote de pulsadores.
-- Conversión analógico-digital y calibración.
-- Lectura de sensores.
-- Filtros de promedio móvil y EMA.
-- Control PWM de LED y servomotores.
-- Implementación de histéresis.
-- Integración de un nodo embebido.
+| 01 | Plataforma de desarrollo: microcontrolador/SBC, toolchain y primer firmware | [Consultar](./p01-plataforma/) |
+| 02 | Entradas y salidas (GPIO) mediante sensores y actuadores | [Consultar](./p02-gpio/) |
+| 03 | Transferencia de datos por Wi-Fi/BLE con mensajería MQTT | [Consultar](./p03-mqtt/) |
 
 ## Material incluido
 
-Cada práctica cuenta con:
-
-- Reporte técnico en PDF.
+- Reportes técnicos.
 - Código fuente.
-- Diagramas de conexiones.
-- Tablas y gráficas.
-- Scripts de análisis.
-- Simuladores interactivos HTML.
-- Documentación de funcionamiento.
+- Diagramas de arquitectura y conexiones.
+- Tablas de resultados.
+- Gráficas y scripts de análisis.
+- Simuladores interactivos.
+- Cuestionarios.
+- Documentación de reproducción.
 
-## Tecnologías y herramientas
+## Tecnologías utilizadas
 
 - ESP32
 - Arduino
@@ -65,14 +40,23 @@ Cada práctica cuenta con:
 - C/C++
 - Python
 - NumPy
-- Wokwi
+- Wi-Fi
+- Bluetooth Low Energy (BLE)
+- MQTT
+- Mosquitto
 - HTML, CSS y JavaScript
 
-## Nota sobre los resultados
+## Validación
 
-La documentación distingue entre resultados calculados,
-simulados y pruebas ejecutadas localmente. Las mediciones
-físicas requieren validación en el hardware correspondiente.
+Los reportes distinguen entre resultados calculados,
+simulaciones, pruebas locales y mediciones físicas
+pendientes de realizar.
+
+## Relación con el proyecto integrador
+
+Las prácticas proporcionan los fundamentos para el
+desarrollo de PostureAI, un sistema de monitoreo postural
+mediante inteligencia artificial en el borde.
 
 ---
 

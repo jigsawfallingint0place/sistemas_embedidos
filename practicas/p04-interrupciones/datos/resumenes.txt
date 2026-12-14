@@ -1,0 +1,1 @@
+Pendiente de captura física. Los resúmenes sintéticos están en resumen_modelo.json y resumen_periodos_modelo.csv.
